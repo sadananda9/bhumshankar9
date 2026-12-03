@@ -1,0 +1,17 @@
+{
+  "name": "Bhumshankar Pahadi Organik",
+  "short_name": "Bhumshankar",
+  "description": "Single-origin organic staples from Nepali hill farms, delivered across Kathmandu Valley.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F3EF",
+  "theme_color": "#1B3A2F",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

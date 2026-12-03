@@ -1,0 +1,43 @@
+// Production Wrangler config for Bhumshankar Pahadi Organik.
+// Copy this to wrangler.production.jsonc and fill in your real values.
+// Never commit a file with real secrets; use wrangler secret / .dev.vars for secrets.
+
+{
+  "name": "bhumshankar-pahadi-organik",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-02",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "triggers": {
+    // Retention / anonymisation job: runs daily at 03:00 UTC. Required for the
+    // 12-month order retention promise in the privacy page.
+    "crons": ["0 3 * * *"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      // Production D1 binding — replace with your real database name and id.
+      "database_name": "bhumshankar-production",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  "vars": {
+    // Non-secret runtime configuration only.
+    "ORDER_NOTIFY_EMAIL": "orders@example.com",
+    "ORDER_FROM_EMAIL": "Bhumshankar Orders <orders@example.com>",
+    "ESEWA_ENV": "test",
+    "KHALTI_ENV": "test"
+  },
+  // Secrets (set with `wrangler secret`, never committed):
+  //   ADMIN_TOKEN       order desk password
+  //   ORDER_IP_SALT     required salt for hashing customer IPs
+  //   RESEND_API_KEY    owner order-alert email
+  //   ORDER_NOTIFY_EMAIL where order alerts go
+  //   RIDER_TOKEN       rider delivery desk password (enables /api/rider/orders)
+  //   PAY_TOKEN_SECRET  optional HMAC key for 30-minute payment tokens
+  //   ESEWA_MERCHANT_CODE / ESEWA_SECRET_KEY   online checkout (when live)
+  //   KHALTI_SECRET_KEY                   online checkout (when live)
+}

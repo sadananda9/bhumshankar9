@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your basket — Bhumshankar Pahadi Organik</title>
+  <meta name="description" content="Review your basket and place an order for delivery across Kathmandu Valley.">
+  <meta name="theme-color" content="#1B3A2F">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/assets/styles.bfee1d3980.css">
+  <script src="/assets/data.e3e07ee003.js" defer></script>
+  <script src="/assets/app.c8bda7e064.js" defer></script>
+</head>
+<body data-page="cart">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Bhumshankar Pahadi Organik — home">
+        <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#1B3A2F"/>
+          <path d="M48 13C29 13 16 24 16 41c0 5 1.6 8.4 3.4 10.4C31 50 46 39.5 48 13Z" fill="#DCEADF"/>
+          <path d="M16 53c5-15 14-24 26-31" stroke="#B87333" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Bhumshankar</span>
+          <span class="brand__sub">Pahadi Organik</span>
+        </span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/shop">Shop</a>
+        <a href="/about">Our story</a>
+        <a href="/#how">How it works</a>
+        <a href="/#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart-link" href="/cart" aria-label="Basket" aria-current="page">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M6 7h12l1.2 13H4.8L6 7Z" stroke-linejoin="round"/>
+            <path d="M9 7V6a3 3 0 0 1 6 0v1" stroke-linecap="round"/>
+          </svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open menu</span>
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
+        <ul class="breadcrumb">
+          <li><a href="/">Home</a></li>
+          <li aria-current="page">Basket</li>
+        </ul>
+        <h1>Your basket</h1>
+        <p class="lede">Nothing is charged online. We confirm stock by phone, then dispatch.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div id="cart-root">
+        <section class="confirmation" id="order-confirmation" hidden tabindex="-1" aria-labelledby="conf-heading">
+          <div class="confirmation__mark" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
+          </div>
+          <h2 id="conf-heading">Order request received</h2>
+          <p>Your reference is</p>
+          <p class="ref" id="conf-ref"></p>
+          <p id="conf-message"></p>
+          <div class="confirmation__lines" id="conf-lines"></div>
+          <p class="form-note" id="conf-pay"></p>
+          <div class="conf-pay-actions" id="conf-pay-actions" hidden></div>
+          <div class="hero__actions center-actions mt-4">
+            <a class="btn btn-primary" href="/shop">Continue shopping</a>
+            <a class="btn btn-outline" href="/">Back home</a>
+          </div>
+        </section>
+
+        <div id="cart-body" class="cart-layout">
+          <div>
+            <section class="cart-panel" aria-labelledby="basket-heading">
+              <h2 id="basket-heading" class="title-sm">In your basket</h2>
+              <ul class="cart-lines" id="cart-lines"></ul>
+            </section>
+
+            <section class="checkout-panel mt-4" aria-labelledby="checkout-heading">
+              <h2 id="checkout-heading" class="title-sm">Delivery details</h2>
+              <form id="checkout-form" class="checkout-grid" novalidate>
+                <div class="field">
+                  <label for="co-name">Full name</label>
+                  <input class="input" id="co-name" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Who should the rider ask for?">
+                  <p class="form-error" role="alert"></p>
+                </div>
+                <div class="field">
+                  <label for="co-phone">Mobile number</label>
+                  <input class="input" id="co-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="98XXXXXXXX">
+                  <p class="form-error" role="alert"></p>
+                </div>
+                <div class="field field--full">
+                  <label for="co-address">Delivery address</label>
+                  <textarea class="textarea" id="co-address" name="address" autocomplete="street-address" required maxlength="240" placeholder="Street, ward number and a landmark"></textarea>
+                  <p class="form-error" role="alert"></p>
+                </div>
+                <div class="field">
+                  <label for="co-city">Delivery area</label>
+                  <div class="select-wrap">
+                    <select class="select" id="co-city" name="city" required>
+                      <option value="">Choose an area</option>
+                      <option value="Kathmandu">Kathmandu</option>
+                      <option value="Lalitpur">Lalitpur</option>
+                      <option value="Bhaktapur">Bhaktapur</option>
+                      <option value="Kirtipur">Kirtipur</option>
+                    </select>
+                  </div>
+                  <p class="form-error" role="alert"></p>
+                </div>
+                <div class="field">
+                  <label for="co-notes">Notes for the rider <span class="form-note">(optional)</span></label>
+                  <input class="input" id="co-notes" name="notes" type="text" maxlength="200" placeholder="Landmark, gate code, delivery window">
+                </div>
+                <fieldset class="field--full">
+                  <legend>Payment method</legend>
+                  <div class="pay-options">
+                    <label class="pay-option">
+                      <input type="radio" name="payment" value="cod" checked>
+                      <span><strong>Cash on delivery</strong><span>Pay the rider when your order arrives.</span></span>
+                    </label>
+                    <label class="pay-option">
+                      <input type="radio" name="payment" value="esewa">
+                      <span><strong>eSewa</strong><span>We send a payment request after confirming stock.</span></span>
+                    </label>
+                    <label class="pay-option">
+                      <input type="radio" name="payment" value="khalti">
+                      <span><strong>Khalti</strong><span>We send a payment request after confirming stock.</span></span>
+                    </label>
+                  </div>
+                  <p class="form-error" role="alert"></p>
+                </fieldset>
+                <div class="field--full consent-block">
+                  <label class="consent">
+                    <input type="checkbox" name="consent" required>
+                    <span>I agree to be contacted on this number about this order and I have read the <a href="/privacy">privacy note</a>. <span class="req">Required</span></span>
+                  </label>
+                  <label class="consent">
+                    <input type="checkbox" name="updatesOptIn">
+                    <span>Send me occasional harvest updates on this number. Optional — ask us to stop any time.</span>
+                  </label>
+                  <p class="form-error" role="alert"></p>
+                </div>
+                <div class="field--full">
+                  <p class="form-alert" id="checkout-status" role="alert" aria-live="polite"></p>
+                  <button class="btn btn-primary w-full" type="submit">Place order request</button>
+                  <p class="form-note mt-2">We never ask for your PIN or OTP. See our <a href="/about#returns">returns policy</a>.</p>
+                </div>
+              </form>
+            </section>
+          </div>
+
+          <aside class="summary-panel" aria-labelledby="summary-heading">
+            <h2 id="summary-heading" class="title-sm">Order summary</h2>
+            <div class="summary-row"><span>Subtotal</span><span id="sum-subtotal">Rs. 0.00</span></div>
+            <div class="summary-row"><span>Delivery</span><span id="sum-delivery">Rs. 0.00</span></div>
+            <p class="delivery-hint" id="delivery-hint"></p>
+            <div class="summary-row summary-total"><span>Total</span><span id="sum-total">Rs. 0.00</span></div>
+            <p class="form-note">Payable on delivery, or by eSewa / Khalti request. Total due: <strong id="checkout-total">Rs. 0.00</strong>.</p>
+            <a class="btn btn-outline btn-sm" href="/shop">Add more items</a>
+          </aside>
+        </div>
+
+        <section class="empty-state mb-8" id="cart-empty" hidden>
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 7h12l1.2 13H4.8L6 7Z" stroke-linejoin="round"/>
+            <path d="M9 7V6a3 3 0 0 1 6 0v1" stroke-linecap="round"/>
+          </svg>
+          <h3>Your basket is empty</h3>
+          <p>Start with the honey and the ghee — the two jars that say the most about how we buy.</p>
+          <a class="btn btn-primary" href="/shop">Browse the shop</a>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/" aria-label="Bhumshankar Pahadi Organik — home">
+            <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+              <rect width="64" height="64" rx="14" fill="#2D5A45"/>
+              <path d="M48 13C29 13 16 24 16 41c0 5 1.6 8.4 3.4 10.4C31 50 46 39.5 48 13Z" fill="#DCEADF"/>
+              <path d="M16 53c5-15 14-24 26-31" stroke="#B87333" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+            </svg>
+            <span class="brand__text">
+              <span class="brand__name">Bhumshankar</span>
+              <span class="brand__sub">Pahadi Organik</span>
+            </span>
+          </a>
+          <p class="footer-about">Organic staples and seasonal produce from named hill farms, delivered across Kathmandu Valley.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Shop</h3>
+          <ul>
+            <li><a href="/shop?category=grains">Grains &amp; staples</a></li>
+            <li><a href="/shop?category=oils">Oils &amp; ghee</a></li>
+            <li><a href="/shop?category=honey">Honey</a></li>
+            <li><a href="/shop?category=greens">Fresh greens</a></li>
+            <li><a href="/shop?category=spices">Spices</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="/about">Our story</a></li>
+            <li><a href="/#how">How it works</a></li>
+            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/cart">Basket</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Order desk</h3>
+          <ul>
+            <li><a href="mailto:orders@bhumshankar.com.np">orders@bhumshankar.com.np</a></li>
+            <li>9 AM – 8 PM, every day</li>
+            <li>Kathmandu Valley, Nepal</li>
+            <li>Cash &middot; eSewa &middot; Khalti</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Bhumshankar Pahadi Organik. All rights reserved.</span>
+        <span>Prices in NPR, inclusive of applicable taxes.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

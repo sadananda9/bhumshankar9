@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Order records live in the shop's database and are never used for crawling.
+Sitemap: https://bhumshankar-pahadi-organik-fogio6.freebuff.site/sitemap.xml

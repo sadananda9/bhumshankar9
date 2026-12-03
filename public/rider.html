@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rider desk — Bhumshankar Pahadi Organik</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1B3A2F">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/assets/styles.bfee1d3980.css">
+  <script src="/assets/rider.fce1ccdcc5.js" defer></script>
+</head>
+<body data-page="rider">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Bhumshankar Pahadi Organik — home">
+        <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#1B3A2F"/>
+          <path d="M48 13C29 13 16 24 16 41c0 5 1.6 8.4 3.4 10.4C31 50 46 39.5 48 13Z" fill="#DCEADF"/>
+          <path d="M16 53c5-15 14-24 26-31" stroke="#B87333" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Bhumshankar</span>
+          <span class="brand__sub">Rider desk</span>
+        </span>
+      </a>
+      <a class="btn btn-ghost btn-sm" href="/">Back to shop</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container section--tight">
+      <div class="page-head">
+        <ul class="breadcrumb"><li><a href="/">Home</a></li><li aria-current="page">Rider desk</li></ul>
+        <h1>Rider deliveries</h1>
+        <p class="lede">Claim dispatched orders, mark them delivered or returned, and collect cash on delivery at handover.</p>
+      </div>
+
+      <section id="rider-gate" class="admin-gate" aria-labelledby="rider-gate-heading">
+        <h1 id="rider-gate-heading" class="admin-title">Rider desk</h1>
+        <p class="lede">Enter the rider desk password to open today’s delivery list.</p>
+        <form id="rider-form" class="admin-form" novalidate>
+          <div class="field">
+            <label for="rider-token">Desk password</label>
+            <input class="input" id="rider-token" name="token" type="password" autocomplete="current-password" required>
+            <p class="form-error" role="alert" id="rider-error"></p>
+          </div>
+          <button class="btn btn-primary" type="submit">Open rider desk</button>
+        </form>
+        <p class="form-note">The password is the <code>RIDER_TOKEN</code> value set in the site’s secrets.</p>
+      </section>
+
+      <section id="rider-desk" hidden aria-labelledby="rider-desk-heading">
+        <div class="admin-head">
+          <div>
+            <h1 id="rider-desk-heading" class="admin-title">Today’s deliveries</h1>
+            <p class="results-meta" id="rider-count" aria-live="polite"></p>
+          </div>
+          <div class="admin-actions">
+            <button class="btn btn-outline btn-sm" type="button" id="rider-refresh">Refresh</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="rider-lock">Lock</button>
+          </div>
+        </div>
+        <p class="form-alert" id="rider-status" role="alert" aria-live="polite"></p>
+        <div class="order-list" id="rider-list"></div>
+        <p class="empty-state" id="rider-empty" hidden>No deliveries to claim. Dispatched orders appear here.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Bhumshankar Pahadi Organik. All rights reserved.</span>
+        <span>Prices in NPR, inclusive of applicable taxes.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

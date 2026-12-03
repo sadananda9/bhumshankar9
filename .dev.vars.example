@@ -1,0 +1,29 @@
+# Example local development variables for Bhumshankar Pahadi Organik.
+# Copy to .dev.vars and fill in real values. This file is gitignored locally.
+# Secrets must never be committed to the repository.
+
+# Required: long random admin desk password. Protects /api/admin/orders.
+ADMIN_TOKEN=replace-with-a-long-random-secret
+
+# Required: salt for hashing customer IPs. Orders and admin traffic return 503
+# without it in production.
+ORDER_IP_SALT=replace-with-a-long-random-salt
+
+# Owner notification email (Resend). Order emails are sent asynchronously after
+# checkout; a failed email never loses an order.
+RESEND_API_KEY=re_your_resend_key
+ORDER_NOTIFY_EMAIL=orders@example.com
+ORDER_FROM_EMAIL="Bhumshankar Orders <orders@example.com>"
+
+# Optional HMAC key for 30-minute payment tokens. Falls back to ADMIN_TOKEN.
+PAY_TOKEN_SECRET=replace-with-a-long-random-secret
+
+# Optional gateway credentials for online checkout. Only add these when ready to
+# accept live payments. Test paths are used when omitted.
+ESEWA_MERCHANT_CODE=EPAYTEST
+ESEWA_SECRET_KEY=replace-with-esewa-secret
+KHALTI_SECRET_KEY=replace-with-khalti-secret
+
+# Rider delivery desk password. Protects /api/rider/orders. Required to enable
+# the rider dashboard (claim delivered/returned orders, collect COD).
+RIDER_TOKEN=replace-with-a-long-random-secret

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track your order — Bhumshankar Pahadi Organik</title>
+  <meta name="description" content="Enter your order reference to check the status of your Bhumshankar Pahadi Organik delivery.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1B3A2F">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/assets/styles.bfee1d3980.css">
+  <script src="/assets/track.5dcb859809.js" defer></script>
+</head>
+<body data-page="track">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Bhumshankar Pahadi Organik — home">
+        <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#1B3A2F"/>
+          <path d="M48 13C29 13 16 24 16 41c0 5 1.6 8.4 3.4 10.4C31 50 46 39.5 48 13Z" fill="#DCEADF"/>
+          <path d="M16 53c5-15 14-24 26-31" stroke="#B87333" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Bhumshankar</span>
+          <span class="brand__sub">Track order</span>
+        </span>
+      </a>
+      <a class="btn btn-ghost btn-sm" href="/">Back to shop</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container section--tight">
+      <div class="page-head">
+        <ul class="breadcrumb"><li><a href="/">Home</a></li><li aria-current="page">Track your order</li></ul>
+        <h1>Track your order</h1>
+        <p class="lede">Enter your order reference (starts with <code>BPO-</code>) to see the status of your delivery.</p>
+      </div>
+
+      <div class="track">
+        <div class="track-lookup">
+          <form id="track-form" class="admin-form" novalidate>
+            <div class="field">
+              <label for="track-ref">Order reference</label>
+              <input class="input" id="track-ref" name="ref" type="text" inputmode="text" autocapitalize="characters" autocomplete="off" required placeholder="BPO-20261203-ABCD">
+              <p class="form-error" role="alert" id="track-error"></p>
+            </div>
+            <button class="btn btn-primary" type="submit">Check status</button>
+          </form>
+          <p class="form-note">Your reference is on the confirmation screen you saw after placing the order.</p>
+        </div>
+
+        <section id="track-result" hidden class="track-result">
+          <div class="track-header">
+            <h2>Order <span id="track-ref-value"></span></h2>
+            <span class="status-pill" id="track-status-pill">—</span>
+          </div>
+          <div class="track-grid">
+            <div class="track-field">
+              <span class="track-label">Status</span>
+              <span class="track-value" id="track-status-value">—</span>
+            </div>
+            <div class="track-field">
+              <span class="track-label">Placed</span>
+              <span class="track-value" id="track-placed-value">—</span>
+            </div>
+            <div class="track-field">
+              <span class="track-label">Delivery area</span>
+              <span class="track-value" id="track-city-value">—</span>
+            </div>
+            <div class="track-field">
+              <span class="track-label">Payment</span>
+              <span class="track-value" id="track-payment-value">—</span>
+            </div>
+            <div class="track-field">
+              <span class="track-label">Total</span>
+              <span class="track-value" id="track-total-value">—</span>
+            </div>
+            <div class="track-field">
+              <span class="track-label">Email alert</span>
+              <span class="track-value" id="track-notified-value">—</span>
+            </div>
+          </div>
+
+          <div class="track-items">
+            <h3>Items</h3>
+            <ul class="order-card__items" id="track-items-list"></ul>
+            <div class="summary-total">
+              <span>Total</span>
+              <span class="track-value" id="track-items-total-value">—</span>
+            </div>
+          </div>
+
+          <div class="track-history">
+            <h3>Order history</h3>
+            <div class="order-card__history" id="track-history-list"></div>
+          </div>
+
+          <p class="form-note mt-4">We will call the number on your order to confirm stock before dispatch. Delivery is across Kathmandu, Lalitpur, Bhaktapur and Kirtipur.</p>
+        </section>
+
+        <section id="track-notfound" hidden class="empty-state">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <h3>We could not find that order</h3>
+          <p>Check the reference and try again, or write to <a href="mailto:orders@bhumshankar.com.np">orders@bhumshankar.com.np</a> with your name and phone number.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Bhumshankar Pahadi Organik. All rights reserved.</span>
+        <span>Prices in NPR, inclusive of applicable taxes.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

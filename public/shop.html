@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop — Bhumshankar Pahadi Organik</title>
+  <meta name="description" content="Browse single-origin honey, bilona ghee, heritage rice, millet, cold-pressed mustard oil, seasonal greens and hill spices. Delivered across Kathmandu Valley.">
+  <meta name="theme-color" content="#1B3A2F">
+  <link rel="canonical" href="/shop">
+  <meta property="og:url" content="/shop">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/assets/styles.bfee1d3980.css">
+  <script src="/assets/data.e3e07ee003.js" defer></script>
+  <script src="/assets/app.c8bda7e064.js" defer></script>
+</head>
+<body data-page="shop">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Bhumshankar Pahadi Organik — home">
+        <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#1B3A2F"/>
+          <path d="M48 13C29 13 16 24 16 41c0 5 1.6 8.4 3.4 10.4C31 50 46 39.5 48 13Z" fill="#DCEADF"/>
+          <path d="M16 53c5-15 14-24 26-31" stroke="#B87333" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Bhumshankar</span>
+          <span class="brand__sub">Pahadi Organik</span>
+        </span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/shop" aria-current="page">Shop</a>
+        <a href="/about">Our story</a>
+        <a href="/#how">How it works</a>
+        <a href="/#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart-link" href="/cart" aria-label="Basket">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M6 7h12l1.2 13H4.8L6 7Z" stroke-linejoin="round"/>
+            <path d="M9 7V6a3 3 0 0 1 6 0v1" stroke-linecap="round"/>
+          </svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open menu</span>
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
+        <ul class="breadcrumb">
+          <li><a href="/">Home</a></li>
+          <li aria-current="page">Shop</li>
+        </ul>
+        <h1>The shop</h1>
+        <p class="lede">Everything here comes from a named farm in Nepal. Prices are per unit, in NPR, and the basket is itemised before you order.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="shop-layout">
+        <div class="filters">
+          <div class="filter-bar">
+            <div class="chips" role="group" aria-label="Filter by category">
+              <button class="chip is-active" type="button" data-category="all" aria-pressed="true">All</button>
+              <button class="chip" type="button" data-category="grains" aria-pressed="false">Grains</button>
+              <button class="chip" type="button" data-category="oils" aria-pressed="false">Oils &amp; ghee</button>
+              <button class="chip" type="button" data-category="honey" aria-pressed="false">Honey</button>
+              <button class="chip" type="button" data-category="greens" aria-pressed="false">Greens</button>
+              <button class="chip" type="button" data-category="spices" aria-pressed="false">Spices</button>
+            </div>
+          </div>
+          <div class="shop-tools">
+            <div class="search-field">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <label class="sr-only" for="shop-search">Search products</label>
+              <input class="input" id="shop-search" type="search" placeholder="Search honey, rice, ghee…" autocomplete="off">
+            </div>
+            <div class="select-wrap">
+              <label class="sr-only" for="shop-sort">Sort products</label>
+              <select class="select" id="shop-sort">
+                <option value="featured">Sort: featured</option>
+                <option value="price-asc">Price: low to high</option>
+                <option value="price-desc">Price: high to low</option>
+                <option value="name">Name: A to Z</option>
+              </select>
+            </div>
+            <p class="results-meta" id="shop-count" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="product-grid" id="shop-grid"></div>
+
+        <div class="empty-state" id="shop-empty" hidden>
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <h3>Nothing on this shelf</h3>
+          <p>Try a different category or a shorter search.</p>
+          <button class="btn btn-outline" type="button" data-clear-filters>Clear filters</button>
+        </div>
+
+        <noscript>
+          <p>The catalogue is rendered in your browser. Enable JavaScript to browse and order, or write to <a href="mailto:orders@bhumshankar.com.np">orders@bhumshankar.com.np</a>.</p>
+        </noscript>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/" aria-label="Bhumshankar Pahadi Organik — home">
+            <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+              <rect width="64" height="64" rx="14" fill="#2D5A45"/>
+              <path d="M48 13C29 13 16 24 16 41c0 5 1.6 8.4 3.4 10.4C31 50 46 39.5 48 13Z" fill="#DCEADF"/>
+              <path d="M16 53c5-15 14-24 26-31" stroke="#B87333" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+            </svg>
+            <span class="brand__text">
+              <span class="brand__name">Bhumshankar</span>
+              <span class="brand__sub">Pahadi Organik</span>
+            </span>
+          </a>
+          <p class="footer-about">Organic staples and seasonal produce from named hill farms, delivered across Kathmandu Valley.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Shop</h3>
+          <ul>
+            <li><a href="/shop?category=grains">Grains &amp; staples</a></li>
+            <li><a href="/shop?category=oils">Oils &amp; ghee</a></li>
+            <li><a href="/shop?category=honey">Honey</a></li>
+            <li><a href="/shop?category=greens">Fresh greens</a></li>
+            <li><a href="/shop?category=spices">Spices</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="/about">Our story</a></li>
+            <li><a href="/#how">How it works</a></li>
+            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/cart">Basket</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Order desk</h3>
+          <ul>
+            <li><a href="mailto:orders@bhumshankar.com.np">orders@bhumshankar.com.np</a></li>
+            <li>9 AM – 8 PM, every day</li>
+            <li>Kathmandu Valley, Nepal</li>
+            <li>Cash &middot; eSewa &middot; Khalti</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Bhumshankar Pahadi Organik. All rights reserved.</span>
+        <span>Prices in NPR, inclusive of applicable taxes.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

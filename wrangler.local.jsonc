@@ -1,0 +1,27 @@
+{
+  "name": "bpo-local",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "dev": {
+    "port": 8788
+  },
+  "triggers": {
+    "crons": ["0 3 * * *"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "bpo-local",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  "vars": {
+    "ADMIN_TOKEN": "test-desk-token-1234567890",
+    "ORDER_IP_SALT": "local-dev-salt"
+  }
+}

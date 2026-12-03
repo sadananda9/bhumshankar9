@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order desk — Bhumshankar Pahadi Organik</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1B3A2F">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.bfee1d3980.css">
+  <script src="/assets/admin.968dcc5e89.js" defer></script>
+</head>
+<body data-page="admin">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Bhumshankar Pahadi Organik — home">
+        <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#1B3A2F"/>
+          <path d="M48 13C29 13 16 24 16 41c0 5 1.6 8.4 3.4 10.4C31 50 46 39.5 48 13Z" fill="#DCEADF"/>
+          <path d="M16 53c5-15 14-24 26-31" stroke="#B87333" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Bhumshankar</span>
+          <span class="brand__sub">Order desk</span>
+        </span>
+      </a>
+      <a class="btn btn-ghost btn-sm" href="/">Back to shop</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container admin">
+      <section class="admin-gate" id="admin-gate" aria-labelledby="gate-heading">
+        <h1 id="gate-heading" class="admin-title">Order desk</h1>
+        <p class="lede">Orders placed on the shop land here. Enter the desk password to open today's list.</p>
+        <form id="admin-form" class="admin-form" novalidate>
+          <div class="field">
+            <label for="admin-token">Desk password</label>
+            <input class="input" id="admin-token" name="token" type="password" autocomplete="current-password" required>
+            <p class="form-error" role="alert" id="admin-error"></p>
+          </div>
+          <button class="btn btn-primary" type="submit">Open the desk</button>
+        </form>
+        <p class="form-note">The password is the <code>ADMIN_TOKEN</code> value set in the site's secrets. It is kept only for this browser tab.</p>
+      </section>
+
+      <section id="admin-desk" hidden aria-labelledby="desk-heading">
+        <div class="admin-head">
+          <div>
+            <h1 id="desk-heading" class="admin-title">Today's orders</h1>
+            <p class="results-meta" id="desk-count" aria-live="polite"></p>
+          </div>
+          <div class="admin-actions">
+            <button class="btn btn-outline btn-sm" type="button" id="admin-refresh">Refresh</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="admin-lock">Lock</button>
+          </div>
+        </div>
+        <p class="form-alert" id="desk-status" role="alert" aria-live="polite"></p>
+        <div class="order-list" id="order-list"></div>
+        <p class="empty-state" id="desk-empty" hidden>No orders yet. New ones appear here as soon as a customer checks out.</p>
+        <p class="admin-more"><button class="btn btn-outline btn-sm" type="button" id="admin-more" hidden>Load older orders</button></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
